@@ -11,7 +11,7 @@ Click on the link below to navigate to the corresponding section.
 ## Contents
 
 - [Introduction](https://github.com/mrlazy1708/Screeps2/wiki/1-Introduction) - Overview of the game logic.
-  - [Time](https://github.com/mrlazy1708/Screeps2/wiki/1-Introduction#Game Time) - In-game clocking scheme.
+  - [Time](https://github.com/mrlazy1708/Screeps2/wiki/1-Introduction#Time) - In-game clocking scheme.
   - [Random](https://github.com/mrlazy1708/Screeps2/wiki/1-Introduction#Random) - Randomness related to game world construction.
 - [Game World](https://github.com/mrlazy1708/Screeps2/wiki/2-GameWorld) - Introduction to the game world structure and in-game objects.
   - [Room](https://github.com/mrlazy1708/Screeps2/wiki/2-GameWorld#Room) - Basic division unit of the game world.
