@@ -1,5 +1,3 @@
-# Screeps2
-
 Welcome to the **Screeps2** [wiki](https://github.com/mrlazy1708/Screeps2/wiki)!
 
 Here you can get information about **Screeps2** from different aspects. To get a detailed introduction of the original game, please refer to [Screeps docs](https://docs.screeps.com).
