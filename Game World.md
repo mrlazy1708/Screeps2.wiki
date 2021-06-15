@@ -2,7 +2,7 @@ The whole game is running on several almost isolated 2D plain, called **shard**s
 
 
 
-### Room
+## Room
 
 Each **shard** is divided into interconnected **room**s. A **room** is a closed rectangular space with discrete cells in fixed size. All physical events occur within a specific **room**. Each **Room** has:
 
@@ -13,7 +13,7 @@ Each **shard** is divided into interconnected **room**s. A **room** is a closed 
 
 
 
-#### Room Position
+### Room Position
 
 Cells in room are represented by **room position**s. Each **room position** consists of three parts:
 
@@ -23,7 +23,7 @@ Cells in room are represented by **room position**s. Each **room position** cons
 
 
 
-#### Room Terrain
+### Room Terrain
 
 Each **room**'s landscape is consistant and unique, called **room terrain**. **Terrain**s are generated as a whole during the initialization procedure of the game world and stay unchanged afterwards. It consists of three types of surface:
 
@@ -35,7 +35,7 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
 
 
 
-#### Room Object
+### Room Object
 
 **Room object**s are physical entities. Almost enery object in the game is a **room object**. Each **room object**s have:
 
@@ -44,7 +44,7 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
 
 
 
-### Creep
+## Creep
 
 **Creep**s are your mobile units. It is a **room object** and is created by a **spawn**. Most actions in the game are conducted by a certain **creep**. They can move, collect resources, defense your colony and attack other player's **creep**s to expand your territory. Any **Creep** has a life cycle, after which it will die but leave its resource in place. So you not only need to control existing creeps but set up manufacturing and automatic control of superseding generations of your creeps as well. **Creep**s have:
 
@@ -68,7 +68,7 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
 
 
 
-### Structure
+## Structure
 
 **Structure**s are your static units. It's a **room object** and is built by **creep** (except the initial **spawn**, which is directly allocated after respawn by player). There are two types of **structure**:
 

@@ -2,13 +2,13 @@
 
 
 
-### Time
+## Time
 
 Although **Screeps2** is a real-time game, it has its own clocks. The in-game time is denoted as **tick**. It is reset to 0 when the server runs for the first time or reset. Game's **tick** increases by 1 after each game iteration, which means the game engine finished evaluating of all players' script, updating game states and save all current game data to local backup. Therefore **tick** won't update if the server stops running.
 
 
 
-### Random
+## Random
 
 There are several generative actions that requires randomness:
 
