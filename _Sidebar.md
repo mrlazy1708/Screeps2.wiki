@@ -1,7 +1,12 @@
 ### [Introduction](https://github.com/mrlazy1708/Screeps2/wiki/Introduction)
 
-  - [Time](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Time)
-  - [Random](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Random)
+  - [Overview](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Overview)
+- [Time](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Time)
+- [Operation](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Operation)
+- [Resources](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Resources)
+- [Evaluation](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Evaluation)
+- [Visiability](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Time)
+- [Random](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Random)
 
 
 

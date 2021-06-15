@@ -1,10 +1,15 @@
-The whole game is running on several almost isolated 2D plain, called **shard**s, using Descartesain Coordinate System whose origin (0, 0) is situated at the top-left corner. There are intershard portals connecting adjacent **shard**s. The origin of each **shard** is situated at the its center.
-
-
-
 ## Room
 
-Each **shard** is divided into interconnected **room**s. A **room** is a closed rectangular space with discrete cells in fixed size. All physical events occur within a specific **room**. Each **Room** has:
+Each **shard** is divided into interconnected **room**s. A **room** is a closed rectangular space with discrete cells in fixed size. There are three types of **room**s:
+
+- **Claimable room** - it can be occupied as a certain player's territory. There are three states of a **claimable room**:
+  - **claimed** - it has been **claimed** by a player. It has more resources than its **neutral** state.
+  - **reserved** - it is **reserved** by a certain player. In this state, a **room** will have the same amount of resources as in **claimed** state.
+  - **neutral** - it is neither **claimed** nor **reserved**. After the world is initialized, each **room** is **neutral**.
+- **Unclaimable room** - there's no way a player can **claim** or **reserve** it. They typically have more abundant resources than a **claimable room**.
+- **Highway** - aligned in grid across the world. They are clean and public, anyone can move through them without being blocked.
+
+All physical events occur within a specific **room**. Each **room** has:
 
 - `name` - unique string representing the position in the **shard**, such as `W35N28`. It can be denoted as regular expression: `/[WE]\d+[NS]\d+^/`, where:
   - `[WE]` - if the room is located at the western half `W` or the eastern half `E`.
