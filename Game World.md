@@ -1,3 +1,9 @@
+Welcome to the **Screeps2** [wiki](https://github.com/mrlazy1708/Screeps2/wiki)!
+
+-----
+
+<br />
+
 ## Room
 
 Each **shard** is divided into interconnected **room**s. A **room** is a closed rectangular space with discrete cells in fixed size. There are three types of **room**s:
@@ -16,7 +22,7 @@ All physical events occur within a specific **room**. Each **room** has:
     - the following number is the offset relative to center axis, starting from 0.
   - `[NS]` - same above, representing northern `N` or southern `S`.
 
-
+<br />
 
 ### Room Position
 
@@ -26,7 +32,7 @@ Cells in room are represented by **room position**s. Each **room position** cons
 - `y` - y coordinate of cell, relative to **room**'s origin.
 - `roomName` - name of the **room**, which the cell is belonged to.
 
-
+<br />
 
 ### Room Terrain
 
@@ -38,7 +44,7 @@ Each **room**'s landscape is consistant and unique, called **room terrain**. **T
 
 You can obtain detailed cell-wise **room terrain** information as long as you have visiability to its corresponding room.
 
-
+<br />
 
 ### Room Object
 
@@ -47,7 +53,7 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
 - `pos` - the position of **room object**. Therefore the **room** which **room object** is in can be always obtained.
 - `id` - the consistent identification string. It's generated automatically randomly on the creation of this **room object**. It is unique accross all **room object**s so you can index every **room object** via its **id** as long as it's visible to you.
 
-
+<br />
 
 ## Creep
 
@@ -71,7 +77,7 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
   - `CLAIM` - ability to claim territory control.
   - `TOUGH` – sole purpose of defense.
 
-
+<br />
 
 ## Structure
 

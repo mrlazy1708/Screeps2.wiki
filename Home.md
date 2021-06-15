@@ -4,7 +4,7 @@ Here you can get information about **Screeps2** from different aspects. To get a
 
 Click on the link below to navigate to the corresponding section.
 
-
+<br />
 
 ## Contents
 
