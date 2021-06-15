@@ -10,12 +10,12 @@ Click on the link below to navigate to the corresponding section.
 
 ## Contents
 
-- [Introduction](https://github.com/mrlazy1708/Screeps2/wiki/1-Introduction) - Overview of the game logic.
-  - [Time](https://github.com/mrlazy1708/Screeps2/wiki/1-Introduction#Time) - In-game clocking scheme.
-  - [Random](https://github.com/mrlazy1708/Screeps2/wiki/1-Introduction#Random) - Randomness related to game world construction.
-- [Game World](https://github.com/mrlazy1708/Screeps2/wiki/2-GameWorld) - Introduction to the game world structure and in-game objects.
-  - [Room](https://github.com/mrlazy1708/Screeps2/wiki/2-GameWorld#Room) - Basic division unit of the game world.
-  - [Creep](https://github.com/mrlazy1708/Screeps2/wiki/2-GameWorld#Creep) - Your mobile unit by which almost all action is conducted.
-  - [Structure](https://github.com/mrlazy1708/Screeps2/wiki/2-GameWorld#Structure) - Your persistent static unit.
-- [Scripting](https://github.com/mrlazy1708/Screeps2/wiki/3-Scripting) - Direction of how to control your game objects.
-- [Engine](https://github.com/mrlazy1708/Screeps2/wiki/4-Engine) - Architecture of the game engine and how server & client work.
+- [Introduction](https://github.com/mrlazy1708/Screeps2/wiki/Introduction) - Overview of the game logic.
+  - [Time](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Time) - In-game clocking scheme.
+  - [Random](https://github.com/mrlazy1708/Screeps2/wiki/Introduction#Random) - Randomness related to game world construction.
+- [Game World](https://github.com/mrlazy1708/Screeps2/wiki/Game-World) - Introduction to the game world structure and in-game objects.
+  - [Room](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Room) - Basic division unit of the game world.
+  - [Creep](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Creep) - Your mobile unit by which almost all action is conducted.
+  - [Structure](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Structure) - Your persistent static unit.
+- [Scripting](https://github.com/mrlazy1708/Screeps2/wiki/Scripting) - Direction of how to control your game objects.
+- [Engine](https://github.com/mrlazy1708/Screeps2/wiki/Engine) - Architecture of the game engine and how server & client work.

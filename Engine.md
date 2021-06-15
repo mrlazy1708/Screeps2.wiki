@@ -124,3 +124,7 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
 - **public structure** - everyone have access to it. It's denoted directly by **structure**.
 - **owned structure** - only its owner (typically its builder) can operate on it.
 
+
+
+**Screeps2 wiki** *Copyright © 2021 Yiheng Du and Ruicheng Wang*
+
