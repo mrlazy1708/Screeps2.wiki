@@ -13,6 +13,9 @@
 ### [Game World](https://github.com/mrlazy1708/Screeps2/wiki/Game-World)
 
   - [Room](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Room)
+      - [Room Position](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Room-Position)
+      - [Room Terrain](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Room-Terrain)
+      - [Room Object](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Room-Object)
   - [Creep](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Creep)
   - [Structure](https://github.com/mrlazy1708/Screeps2/wiki/Game-World#Structure)
 
