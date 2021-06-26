@@ -1,12 +1,12 @@
 Welcome to the **Screeps2** [wiki](https://github.com/mrlazy1708/Screeps2/wiki)!
 
-# <br /><br />
+<br /><br />
 
 # Shard
 
 The whole game is running on several almost isolated rectangular 2D plain called **shard**s,  The origin of each **shard** is situated at the its center. Each **shard** is divided into several rectangular **room**s, which is the basic unit of territory. The position of each **room** is represented by an unique string, called [**name**](#Room.name) of a **room**.
 
-## <br /><br />
+<br /><br />
 
 # Room
 
@@ -23,13 +23,13 @@ Each **shard** is divided into interconnected **room**s. A **room** is a closed 
 
 #### <span style="color:gray">**Room**</span>.`name`
 
-> A unique string representing the position in the **shard**, such as `W35N28`. It can be denoted as regular expression: `/[WE]\d+[NS]\d+^/`, where:
->
-> - `[WE]` - if the room is located at the western half `W` or the eastern half `E`.
->   - `\d+` the offset relative to center origin. Start from 0 if the room is in the eastern half, or start from 1 if in the wastern half.
-> - `[NS]` - same above, representing if it is northern `N` or southern `S`.
+A unique string representing the position in the **shard**, such as `W35N28`. It can be denoted as regular expression: `/[WE]\d+[NS]\d+^/`, where:
 
-## <br /><br />
+- `[WE]` - if the room is located at the western half `W` or the eastern half `E`.
+  - `\d+` the offset relative to center origin. Start from 0 if the room is in the eastern half, or start from 1 if in the wastern half.
+  - `[NS]` - same above, representing if it is northern `N` or southern `S`.
+
+<br /><br />
 
 ## Room Position
 
@@ -37,17 +37,17 @@ Position of a cell in room are represented by **room position**, using 2D Descar
 
 #### <span style="color:gray">**RoomPosition**</span>.`x`
 
-> Horizontal coordinate of cell, relative to **room**'s origin.
+Horizontal coordinate of cell, relative to **room**'s origin.
 
 #### <span style="color:gray">**RoomPosition**</span>.`y`
 
-> Vertical coordinate of cell, relative to **room**'s origin.
+Vertical coordinate of cell, relative to **room**'s origin.
 
 #### <span style="color:gray">**RoomPosition**</span>.`roomName`
 
-> Name of the **room** which the cell is belonged to.
+Name of the **room** which the cell is belonged to.
 
-## <br /><br />
+<br /><br />
 
 ## Room Terrain
 
@@ -59,7 +59,7 @@ Each **room**'s landscape is consistant and unique, called **room terrain**. **R
 
 You can obtain detailed cell-wise **room terrain** information as long as you have visiability to its corresponding room.
 
-## <br /><br />
+<br /><br />
 
 ## Room Object
 
@@ -67,13 +67,13 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
 
 #### <span style="color:gray">**RoomObject**</span>.`pos`
 
->  The position of **room object**. Therefore the **room** which **room object** is in can be always obtained.
+The position of **room object**. Therefore the **room** which **room object** is in can be always obtained.
 
 #### <span style="color:gray">**RoomObject**</span>.`id`
 
-> The consistent identification string. It's generated automatically randomly on the creation of this **room object**. It is unique accross all **room object**s so you can index every **room object** via its **id** as long as it's visible to you.
+The consistent identification string. It's generated automatically randomly on the creation of this **room object**. It is unique accross all **room object**s so you can index every **room object** via its **id** as long as it's visible to you.
 
-<br />
+<br /><br />
 
 ## Creep
 
@@ -81,33 +81,39 @@ You can obtain detailed cell-wise **room terrain** information as long as you ha
 
 #### <span style="color:gray">**Creep**</span>.`name`
 
-> Determined by player on the creation of them. It is unique only across *your* creeps, which means **creep**s belonged to different players can have the same `name`.
+Determined by player on the creation of them. It is unique only across *your* creeps, which means **creep**s belonged to different players can have the same `name`.
 
 #### <span style="color:gray">**Creep**</span>.`body`
 
-> A sequence up to 50 **bodypart**s. There are 7 avaliable **bodypart** types:
->
-> - `MOVE` - ability to move. The more `MOVE` a **creep** is equipped, the faster (which means more frequently) it can move without being over fatigued.
-> - `WORK` - ability to harvest energy, construct and repair structures, upgrade controllers.
-> - `CARRY` - ability to transfer resources.
-> - `ATTACK` – ability of short-range attack.
-> - `RANGED_ATTACK` – ability of ranged attack.
-> - `HEAL` – ability to heal other **creep**s.
-> - `CLAIM` - ability to claim territory control.
-> - `TOUGH` – sole purpose of defense.
+A sequence up to 50 **bodypart**s. There are 7 avaliable **bodypart** types:
+
+- `MOVE` - ability to move. The more `MOVE` a **creep** is equipped, the faster (which means more frequently) it can move without being over fatigued.
+
+- `WORK` - ability to harvest energy, construct and repair structures, upgrade controllers.
+
+- `CARRY` - ability to transfer resources.
+
+- `ATTACK` – ability of short-range attack.
+
+- `RANGED_ATTACK` – ability of ranged attack.
+
+- `HEAL` – ability to heal other **creep**s.
+
+- `CLAIM` - ability to claim territory control.
+
+- `TOUGH` – sole purpose of defense.
 
 #### <span style="color:gray">**Creep**</span>.`fatigue`
 
-> Represent **creep**'s ability to move at a certain **tick**. If `fatigue` > 0 then **creep** can't move temporarily.
->
-> - Each **bodypart** (except `MOVE` or *empty* `CARRY`) increases `fatigue` when the **creep** moves:
->   - 1 on **road**.
->   - 2 on **plain**.
->   - 10 on **swamp**.
->   - a **creep** can't move into **wall**.
-> - A `MOVE` reduces **creep**'s `fatigue` by 2 per tick until it reaches 0.
+Represent **creep**'s ability to move at a certain **tick**. If `fatigue` > 0 then **creep** can't move temporarily.
 
-## <br /><br />
+- Each **bodypart** (except `MOVE` or *empty* `CARRY`) increases `fatigue` when the **creep** moves:
+  - 1 on **road**.2 on **plain**.
+  - 10 on **swamp**.
+  - a **creep** can't move into **wall**.
+- A `MOVE` reduces **creep**'s `fatigue` by 2 per tick until it reaches 0.
+
+<br /><br />
 
 ## Structure
 
