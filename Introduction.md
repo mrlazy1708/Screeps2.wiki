@@ -10,7 +10,7 @@ The objective of **Screeps2** is not limited to colony expansion and resource ac
 
 ## Overview
 
-The whole game is running on several almost isolated 2D plain called **shard**s, using 2D Descartesain Coordinate System whose origin (0, 0) is situated at the top-left corner. The origin of each **shard** is situated at the its center. Each **shard** is divided into several **room**s, which is the basic unit of territory.
+
 
 <br />
 
