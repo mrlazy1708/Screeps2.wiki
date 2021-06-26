@@ -24,7 +24,7 @@
 
 ​	There are resources (renewable or unrenewable) distributed in each **room**. You can collect and make use of the resources. **Operation**s require resources of certain type. So how (including How To and How Efficiently) you collect and use resources largely determine your performance in game. 
 
-**	Physical resources** are resources that can be derived only by **operation**s. They are denoted directly as **resources**. There are several types of **resources**:
+​	**Physical resources** are resources that can be derived only by **operation**s. They are denoted directly as **resources**. There are several types of **resources**:
 
 - **Energy** - resources that are largely used to creating objects, conducting **operation**s and affecting other objects. This is the most important **resources** in game.
 - **Minerals** - resources that can enhance your units. *Currently not implemented.*
